@@ -1,0 +1,140 @@
+Timing By: AXWare Systems Your source For Competition Timing
+
+NCCAutocross - #5 - 2026 NCC Event 5 - Sat 10-03-2026
+Results - Active heat (All)
+Total Entries: 98
+s1 s2 s3 t1 t2 t3 m x1 x2 x3 x4 mini nov xnc
+
+s1 - 'BMW Stock 1'
+Total Entries: 3 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+1 s1 173 Rafael Garces 2025 BMW Z4 M40i Green 65.813+dnf 64.135 61.682 56.107 52.993 51.433 51.433 [-]3.015
+2 s1 192 Karla Yeakle 2022 BMW M4 Brooklyn Gray 75.644 68.758 64.292 60.000 55.721 54.448 54.448 +3.015
+3 s1 165 Richard MacGregor 2025 BMW M3 Competition AWD Toronto Red 79.104 73.584 69.890 63.623 57.022 56.276 56.276 +1.828
+s2 - 'BMW Stock 2'
+Total Entries: 1 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+1 s2 104 Chris Pippin 2007 BMW Z4 E86 coupe Montego Blue 67.883+1 67.176 60.094 55.182 52.118 53.767 52.118 -
+s3 - 'BMW Stock 3'
+Total Entries: 3 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+1 s3 168 William Elliott 2001 BMW 330i Blue 66.586 62.814 62.154 57.841 56.402 56.091 56.091 [-]3.068
+2 s3 129 Dan Lange 2008 BMW 328xi Red 71.099 72.816 65.842 62.856 60.671 59.159 59.159 +3.068
+3 s3 198 Sage Elliott 2001 BMW 330i Blue 68.494 66.235+2 62.928 59.755+1 58.624+1 57.974+1 59.974 +0.815
+t1 - 'BMW Tuner 1'
+Total Entries: 4 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+1 t1 189 Kam Bakhtian 2008 Z4m coupe Black 53.327 49.951 50.028 49.301 49.363 49.360+1 49.301 [-]3.745
+2 t1 146 Christopher Moody 1997 BMW M3 Alpine White 64.700+1 64.579 59.320+1 57.209 54.528 53.046 53.046 +3.745
+3 t1 188 Steven Grant 2002 BMW 330i Silver 73.347 68.415 65.876 60.302 56.374 54.877 54.877 +1.831
+4 t1 147 Scott Witte 2025 BMW M2 Blue 71.112 66.175+dnf 65.281 59.936 58.017 56.920 56.920 +2.043
+t2 - 'BMW Tuner 2'
+Total Entries: 1 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+1 t2 143 John Lattanzio 2001 BMW Z3 Black 55.262 52.867+1 53.038+2 51.930 63.630+1 51.930 -
+t3 - 'BMW Tuner 3'
+Total Entries: 1 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+1 t3 112 Bryan Goubeau 1997 BMW 318i Black 62.972 55.842+1 55.016 54.094 52.793+1 54.094 -
+m - 'BMW Modified'
+Total Entries: 2 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+1 m 125 Samuel Poticha 2004 BMW 330I ZHP Silver 59.523 52.600 51.908 52.493+dnf 51.208 51.088 51.088 [-]0.709
+2 m 113 Peter Grasso 2020 BMW M2cs Blue 52.845 52.859+1 52.212 51.797 51.844+2 51.797 +0.709
+x1 - 'Non-BMW 1'
+Total Entries: 3 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+1 x1 131 Peter Howard 2022 Chevrolet Camaro Gray 55.838 53.715 52.312 51.903 51.072 50.515 50.515 [-]0.571
+2 x1 149 Emir Amirullah 2026 Chevrolet Corvette Green 54.344 52.268 51.877 51.379 51.560+dnf 51.086 51.086 +0.571
+3 x1 186 Bradford Yeakle 2019 Chevrolet Camaro SS 1LE Riverside Blue 56.583 54.698 53.413 52.940 52.223 53.678+2 52.223 +1.137
+x2 - 'Non-BMW 2'
+Total Entries: 5 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+1 x2 191 Patrick Gaffney 2022 Porsche GT4 Dirty Martini 49.354 47.694 47.438 47.232 56.100+2 47.407 47.232 [-]3.740
+2 x2 176 Alex Yang 2014 Porsche Cayman S Black 55.032 51.555 51.236 51.041 59.564 50.972 50.972 +3.740
+3 x2 115 Chan Won 2025 Lotus Emira V6 Grey 56.310 53.976+1 52.935 53.161 52.135 51.739 51.739 +0.767
+4 x2 111 Kihun Cha 2020 Toyota Supra White 59.739 54.550 53.043 53.058 54.817 52.367 52.367 +0.628
+5 x2 184 Set Koch Jeep grand cherokee 55.403+dnf 55.848 53.560 53.503 53.490 54.191+1 53.490 +1.123
+x3 - 'Non-BMW 3'
+Total Entries: 14 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+1 x3 121 Marc Gange 2018 Audi TT Grey 50.017 48.753 48.058+2 48.135+3 48.092 48.052 48.052 [-]1.133
+2 x3 179 Howard Leikin 2008 Lotus Exige S240 red 51.612 49.493 49.185 49.295 49.553+1 49.002+4 49.185 +1.133
+3 x3 101 Tony Petrilla 2024 Porsche Cayman S Guards Red 55.519 50.705 49.818 49.415 49.286 49.344 49.286 +0.101
+4 x3 152 Curtis Huffman 2020 Subaru WRX White 51.459 50.789 50.205+1 49.573 49.547 49.404 49.404 +0.118
+5 x3 178 Ethan Fermanis 2022 Porsche 718 Cayman S Chalk 53.667 52.398 51.056 51.431 48.893+1 49.527 49.527 +0.123
+6 x3 196 John Cho 2002 Porsche 996 C4S Black 51.136 50.206 50.770 50.471 49.224+1 50.437 50.206 +0.679
+7 x3 127 Florent Abaziou 2007 Lotus Exige S Grey 58.601 54.079+1 51.755 50.854 51.176 50.854 +0.648
+8 x3 128 Larry Reed 2001 Porsche 911 Carrera Cabriolet Black 54.927 53.380 52.293 51.875+1 52.078 51.777 51.777 +0.923
+9 x3 153 Charles Huffman 2020 Subaru WRX White 65.414 62.590 62.386 59.587 55.794 52.719 52.719 +0.942
+10 x3 194 Kyle Prudence 2023 Volkswagen Golf R Blue 62.734 55.753 54.530 54.514 53.583 53.646 53.583 +0.864
+11 x3 183 Aaron Shimanov 2018 Subaru WRX Red 58.229 56.490 55.494 55.064+3 54.617 54.204 54.204 +0.621
+12 x3 181 Mark Beck 2017 Porsche 718 Cayman S Blue 56.732+dnf 56.643+1 55.097 71.234+dnf 55.097 +0.893
+13 x3 132 Anthony Radich 2007 Volkswagen GTI United Gray 59.247 57.032 56.035 55.287 55.919+1 55.287 +0.190
+14 x3 124 Finbar Wade 2002 Subaru WRX Wagon Silver 67.688 61.895 59.837 59.250 59.496 59.562 59.250 +3.963
+Results - Active heat (All) Page 1 of 3
+
+10/3/2026 - Page 1 of 3
+
+x4 - 'Non-BMW 4'
+Total Entries: 11 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+1 x4 199 Meyer Shimanov 2023 Mazda Miata Red 51.269 48.537 48.031 47.420 47.601 47.234 47.234 [-]0.657
+2 x4 162 Roman Marmalyukov 2025 Toyota GR86 Silver 53.464 49.054 48.747+2 48.103 47.891 51.050+dnf 47.891 +0.657
+3 x4 195 Rich Johnston 2025 Subaru BRZ Black 51.928 70.579+dnf 48.792 48.984 48.291+1 48.354 48.354 +0.463
+4 x4 120 Al Pacheco 2022 Toyota GR86 Track bRed 53.654+1 51.471 50.509 50.066 51.085 49.447 49.447 +1.093
+5 x4 117 Jonathan Laor 2023 Mazda MX5 Red 52.799+1 50.188 52.125 50.086 50.276 49.829 49.829 +0.382
+6 x4 141 Austin Jones 1994 Mazda Miata Black 54.703 52.980 52.719 51.822 51.692 50.707 50.707 +0.878
+7 x4 177 Yong Kim 2005 Honda S2000 Black 54.037 55.232 51.037+1 53.711 56.155+3 51.166 51.166 +0.459
+8 x4 166 Yunpeng Xu 1995 Mazda Miata Yellow 54.211 52.904+1 52.616 51.500 51.361 52.092 51.361 +0.195
+9 x4 171 Eli Gadd 2013 Subaru BRZ White 59.152 54.912 53.809 53.749 53.462 54.539 53.462 +2.101
+10 x4 110 Dennis Marmalyukov 2021 Toyota Corolla Hatchback Black 61.897+dnf 55.905 54.666+1 54.301 54.518+dnf 54.554 54.301 +0.839
+11 x4 144 Michael Kohut 2015 Subaru BRZ Blue 60.355 57.886 57.504 55.081 55.478+1 55.150 55.081 +0.780
+mini - 'MINI Class'
+Total Entries: 6 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+1 t1 158 Corey Brown 2012 Mini Cooper JCW Black 64.583 62.526 60.873+dnf 64.778+1 56.989 54.184 54.184 [-]1.251
+2 t1 170 John Preston 2021 Mini Cooper GP3 Gray 72.767+dnf 67.003 65.234+1 62.141 57.565 55.435 55.435 +1.251
+3 s1 156 David Widdifield 2012 Mini S Red 77.736 64.965 58.948 57.263 65.807 56.882 56.882 +1.447
+4 s1 103 Craig Baron 2014 Mini JCW Coupe Orange 71.762 73.500 80.817+dnf 66.145 58.786 57.663 57.663 +0.781
+5 s1 172 Dale Dobroth 2022 Mini 2DR Hardtop S Red 74.941+1 70.537 67.765 63.634 60.374 58.288+3 60.374 +2.711
+6 t1 134 Brandy Brown 2021 Mini GP3 Racing Grey 74.359 70.131 67.692 66.909 62.366 61.434 61.434 +1.060
+nov - 'Novice'
+Total Entries: 4 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+1 ns 155 Kieran Hatton 2022 Kia Stinger GT-Line White 81.419 72.394 68.913 62.485+dnf 65.070 59.751 59.751 [-]0.301
+2 109 Charles Denton 2025 BMW M2 Red 72.853 69.827 71.151 69.054 64.394 60.052 60.052 +0.301
+3 ns 133 Joseph Ponzetti 2022 BMW M3 Competition Blue 72.722 72.638 69.588 67.464 63.910 61.295 61.295 +1.243
+4 ns 107 Charlie Hollerith 2020 Ford Mustang Bullitt Green 74.214 74.030 69.854 69.258 66.476 61.974 61.974 +0.679
+xnc - 'Non-Comp'
+Total Entries: 39 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+1 xnc 291 Patrick Gaffney 2022 Porsche GT4 Dirty Martini 47.243 46.769 46.666 46.482 46.367 46.596+1 46.367 [-]0.709
+2 xnc 221 Marc Gange 2018 Audi TT Grey 49.561 47.666 47.443+1 47.646+1 47.076 47.912+1 47.076 +0.709
+3 xnc 299 Meyer Shimanov 2013 Scion FRS Red 48.325+1 47.206+1 47.127+1 47.090 46.838+1 46.888+2 47.090 +0.014
+4 xnc 262 Roman Marmalyukov 2025 Toyota GR86 Silver 48.794 49.204 48.473+1 48.025+1 48.219 47.892 47.892 +0.802
+5 xnc 252 Curtis Huffman 2020 Subaru WRX White 50.003 49.379+1 49.259+2 48.882 48.617 48.541 48.541 +0.649
+6 xnc 279 Howard Leikin 2008 Lotus Exige S240 red 80.959+dnf 49.019 48.475+2 48.905 48.976 49.244 48.905 +0.364
+7 xnc 289 Kam Bakhtian 2008 Z4m coupe Black 52.596 53.318 49.942+1 49.340 48.918 49.030 48.918 +0.013
+8 xnc 220 Al Pacheco 2022 Toyota GR86 Track bRed 52.595 50.320 49.939 49.601 49.061 49.770 49.061 +0.143
+9 xnc 201 Tony Petrilla 2024 Porsche Cayman S Guards Red 50.191 49.107+1 49.705 49.350 52.589+3 49.588 49.350 +0.289
+10 xnc 296 John Cho 2002 Porsche 996 C4S Black 50.440 49.543 50.025 49.412 49.342+1 49.412 +0.062
+11 xnc 225 Samuel Poticha 2004 BMW 330I ZHP Silver 50.351 50.562 49.912 50.356 50.337 49.912 +0.500
+12 xnc 227 Florent Abaziou 2007 Lotus Exige S Grey 53.657 51.150 50.432 52.014 51.628 52.256+1 50.432 +0.520
+13 xnc 266 Yunpeng Xu 1995 Mazda Miata Yellow 52.010 51.209 52.082 50.924 50.842 50.708 50.708 +0.276
+14 xnc 253 Charles Huffman 2020 Subaru WRX White 54.083 50.758 51.361 51.466 52.564 51.469 50.758 +0.050
+15 xnc 228 Larry Reed 2001 Porsche 911 Carrera Cabriolet Black 52.634 52.661 51.798 51.987 51.126 50.864 50.864 +0.106
+16 xnc 258 Corey Brown 2012 Mini Cooper JCW Black 53.928 52.371 50.980 50.980 +0.116
+17 xnc 243 John Lattanzio 2001 BMW Z3 Black 52.125+2 52.677+1 52.250+1 51.645 51.977+1 51.645 +0.665
+18 xnc 283 Aaron Shimanov 2018 Subaru WRX Red 53.608 52.114 52.556 52.276 51.923 51.923 +0.278
+19 xnc 212 Bryan Goubeau 1997 BMW 318i Black 53.093 54.425 53.009+1 53.662 52.678+2 52.509 52.509 +0.586
+20 xnc 270 John Preston 2021 Mini Cooper GP3 Gray 53.382 55.572 53.314 53.145 54.438 52.568 52.568 +0.059
+21 xnc 265 Richard MacGregor 2025 BMW M3 Competition AWD Toronto Red 56.583 66.139+dnf 54.014 54.202 52.914 53.119 52.914 +0.346
+22 xnc 294 Kyle Prudence 2023 Volkswagen Golf R Blue 54.483 59.581 54.159 54.480 52.951 52.951 +0.037
+23 xnc 271 Eli Gadd 2013 Subaru BRZ White 53.640 54.115 53.256 53.256 +0.305
+24 xnc 210 Dennis Marmalyukov 2021 Toyota Corolla Hatchback Black 53.576 53.870 53.310 53.061+1 52.987+1 53.618 53.310 +0.054
+25 xnc 244 Michael Kohut 2015 Subaru BRZ Blue 55.159 54.618 54.120 54.275 53.484 53.898 53.484 +0.174
+26 xnc 268 William Elliott 2001 BMW 330i Blue 55.720 55.436 55.181 54.546 55.302 55.135+2 54.546 +1.062
+27 xnc 217 Anthony Radich 2007 Volkswagen GTI United Gray 54.796 55.181 55.454 54.800+1 54.796 +0.250
+28 xnc 203 Craig Baron 2014 Mini JCW Coupe Orange 58.288 55.186 56.798 57.124 55.186 +0.390
+29 xnc 256 David Widdifield 2012 Mini S Red 58.793 57.049 56.278 55.219 55.219 +0.033
+30 xnc 207 Charlie Hollerith 2020 Ford Mustang Bullitt Green 61.501 60.435 59.776 56.409 56.221 55.221 55.221 +0.002
+31 xnc 209 Charles Denton 2025 BMW M2 Red 58.684 57.255 56.010 56.710 56.514 56.195+1 56.010 +0.789
+32 xnc 272 Dale Dobroth 2022 Mini 2DR Hardtop S Red 60.123 57.228 57.567 56.165 61.537+dnf 56.696 56.165 +0.155
+Results - Active heat (All) Page 2 of 3
+
+10/3/2026 - Page 2 of 3
+
+33 xnc 298 Sage Elliott 2001 BMW 330i Blue 57.961+1 57.927+1 60.589 58.364+2 56.573 56.454 56.454 +0.289
+34 xnc 233 Joseph Ponzetti 2022 BMW M3 Competition Blue 59.289 58.420 57.563 56.957 56.893 57.427 56.893 +0.439
+35 xnc 229 Dan Lange 2008 BMW 328xi Red 59.781 58.075 58.196 58.214 57.081 57.298 57.081 +0.188
+36 xnc 246 Christopher Moody 1997 BMW M3 Alpine White 58.520 57.536 57.536 +0.455
+37 xnc 255 Kieran Hatton 2022 Kia Stinger GT-Line White 59.486 58.797 58.698 58.680 58.771+1 58.329 58.329 +0.793
+38 xnc 224 Finbar Wade 2002 Subaru WRX Wagon Silver 61.548 59.281+1 61.228 59.287 58.604 59.471 58.604 +0.275
+39 xnc 234 Brandy Brown 2021 Mini GP3 Racing Grey 61.238 61.625 59.435 60.332 59.417 59.676+1 59.417 +0.813

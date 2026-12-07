@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const DATA_DIR = '2025-data',
+const DATA_DIR = path.join(__dirname, '2026-data'),
       SCORES = {
         '1': 10,
         '2': 9,
@@ -16,81 +16,43 @@ const DATA_DIR = '2025-data',
       };
 
 const parseFile = async filePath => {
-    let rawData = await fs.promises.readFile(filePath);
-    rawData = rawData.toString('utf-8');
-    let toReturn = {};
-
-    if (rawData.toString().trim().length < 1)
-        return;
-
-    const lines = rawData.split("\n");
-    let data = {};
+    const rawData = await fs.promises.readFile(filePath, 'utf8');
+    const results = {};
     let drivingClass;
-    for (let line of lines) {
-        line = line.trim();
-        console.log(line);
-
-        if (!line.length || line.startsWith('[') || line.startsWith('+')) {
+    for (const rawLine of rawData.split('\n')) {
+        const line = rawLine.trim();
+        const heading = line.match(/^([a-z][a-z0-9]*)\s+-\s+'.+'$/i);
+        if (heading) {
+            drivingClass = heading[1];
+            results[drivingClass] ??= {};
             continue;
-        } else if (line.match(/^\d+/)) {
-            let pieces = line.match(/(^\d+)[^0-9]+\d{3}([^0-9]+)/);
-            if (!pieces) {
-                console.log(`This line is badly formatted: "${line}"`);
-                throw new Error('fsnajilfnsadjkfdsnajk');
-            }
-            if (!line.match(/\d\d\.\d{3}/))
-                continue;
-            
-            data[pieces[2].trim()] = SCORES[pieces[1]] || 0;
-        } else {
-            if (drivingClass) {
-                toReturn[drivingClass] = data;
-            }
-            drivingClass = line.split(' ')[0];
-            data = {};
         }
+
+        // The row's class code is optional and can differ from the section heading.
+        const entry = line.match(/^(\d+)T?\s+(?:[a-z][a-z0-9]*\s+)?\d+\s+(.+)$/i);
+        if (!drivingClass || !entry || !/\b\d{2,}\.\d{3}\b/.test(entry[2]))
+            continue;
+
+        const [, place, details] = entry;
+        // These exports flatten the columns. The year marks the end of the
+        // driver's name where present. The yearless rows use two-word names.
+        const year = details.match(/\s+(?:\d{4}|\d{2}\?\?)\s+/);
+        const driver = year ? details.slice(0, year.index) : details.split(/\s+/, 2).join(' ');
+        results[drivingClass][driver] = SCORES[place] || 0;
     }
-    toReturn[drivingClass] = data;
-    return toReturn;
+    return results;
 };
 
 const readData = async dataDir => {
-    let toReturn = {};
-    // read directory
-    let fileNames = await fs.promises.readdir(dataDir);
-        console.log(fileNames)
-
-    for (let i in fileNames) {
-        let filename = fileNames[i].toLowerCase();
-        if (!filename.endsWith('txt'))
-            continue;
-            
-        console.log(`Reading file ${filename}`);
-        // get current file name
-        const name = path.parse(filename).name;
-        // get current file extension
-        const ext = path.parse(filename).ext;
-        // get current file path
-        const filepath = path.resolve(dataDir, filename);
-
-        // get information about the file
-        let stat = await fs.promises.stat(filepath);
-
-        // check if the current path is a file or a folder
-        const isFile = stat.isFile();
-
-        // exclude folders
-        if (isFile) {
-            // callback, do something with the file
-            const contents = await parseFile(filepath);
-            if (contents) {
-                console.log(filename)
-                let eventName = filename.match(/event \d+/);
-                toReturn[eventName[0]] = contents;
-            }
+    const results = {};
+    const files = await fs.promises.readdir(dataDir, { withFileTypes: true });
+    files.sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }));
+    for (const file of files) {
+        if (file.isFile() && /^event-\d+\.txt$/i.test(file.name)) {
+            results[path.parse(file.name).name] = await parseFile(path.join(dataDir, file.name));
         }
     }
-    return toReturn;
+    return results;
 };
 
 const combineResults = results => {
@@ -162,7 +124,7 @@ const main = async () => {
     classResults = mapResults(classResults);
     console.log(classResults);
 
-    await exportToCsv(classResults, '2025-results.csv')
+    await exportToCsv(classResults);
 };
 
 main().then(() => {
