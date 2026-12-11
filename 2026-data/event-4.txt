@@ -45,7 +45,7 @@ x3 - 'Non-BMW 3'
 Total Entries: 11 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Total Diff.
 1 x3 120 Marc Gange 2018 Audi TT Grey 48.505 48.287+1 47.753+1 48.139 48.454 48.139 [-]1.270
 2T x3 150 Alejandro Aviles 1995 Acura NSX Red 49.419+2 47.812+3 48.210+1 47.981+3 47.409+1 49.409 +1.270
-3 x3 101 Tony Petrilla 2024 Porsche Cayman S Guards Red 52.441+4 51.197+3 53.125+1 51.270 49.675 49.675 +0.266
+3 x3 101 Antony Petrilla 2024 Porsche Cayman S Guards Red 52.441+4 51.197+3 53.125+1 51.270 49.675 49.675 +0.266
 4T x3 127 Florent Abaziou 2007 Lotus Exige S Grey 55.136 51.704 50.507 50.506+1 50.507 +0.832
 5 x3 287 Peter Windsor 2008 Porsche Boxster S Limited Edition Orange 56.281 52.436 50.981 51.028 50.347+1 50.981 +0.474
 6T x3 183 Mike Brown 2014 Mazda MX-5 Miata White 55.225 51.153 64.630+dnf 56.928+dnf 66.600 51.153 +0.172
@@ -83,12 +83,12 @@ Total Entries: 7 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Total Diff.
 7 s1 215 Hanton Walters 2026 Mini JCE Red 68.921+dnf 65.684 67.980+dnf 62.499 62.135 60.426 +0.329
 nov - 'Novice'
 Total Entries: 6 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Total Diff.
-1 109 Charles Denton 2025 BMW M2 Red 60.868 59.274+1 57.716 56.534+1 56.815 56.815 [-]0.073
-2 145 Brett Cooper 2024 Toyota GR86 Blue 61.856 58.454 59.006+1 56.888 57.755 56.888 +0.073
-3T 198 Jesse Anderson 2024 BMW M2 Black 64.345 57.637 59.429 58.978 64.477+1 57.637 +0.749
-4 ns 133 Joseph Ponzetti 2022 BMW M3 Competition Blue 67.885 65.324 64.518 63.315 62.826 62.826 +5.189
-5 ns 121 Aymon Mahmoud 2023 Subaru BRZ Sapphire Blue 70.739 66.926 87.070+1 74.575+dnf 82.975 66.926 +4.100
-6 187 Charlie Hollerith 2020 Ford Mustang Bullitt Green 70.350 68.743+1 68.969 72.237+dnf 70.650+1 68.969 +2.043
+1 nov 109 Charles Denton 2025 BMW M2 Red 60.868 59.274+1 57.716 56.534+1 56.815 56.815 [-]0.073
+2 nov 145 Brett Cooper 2024 Toyota GR86 Blue 61.856 58.454 59.006+1 56.888 57.755 56.888 +0.073
+3T nov 198 Jesse Anderson 2024 BMW M2 Black 64.345 57.637 59.429 58.978 64.477+1 57.637 +0.749
+4 nov 133 Joseph Ponzetti 2022 BMW M3 Competition Blue 67.885 65.324 64.518 63.315 62.826 62.826 +5.189
+5 nov 121 Aymon Mahmoud 2023 Subaru BRZ Sapphire Blue 70.739 66.926 87.070+1 74.575+dnf 82.975 66.926 +4.100
+6 nov 187 Charlie Hollerith 2020 Ford Mustang Bullitt Green 70.350 68.743+1 68.969 72.237+dnf 70.650+1 68.969 +2.043
 xnc - 'Non-Comp'
 Total Entries: 30 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Total Diff.
 1 xnc 220 Marc Gange 2018 Audi TT Grey 48.942 47.283+1 46.877 46.959+2 46.928+1 46.877 +46.653
@@ -98,7 +98,7 @@ Total Entries: 30 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Total Diff.
 5 xnc 228 Larry Reed 2001 Porsche 911 Carrera Cabriolet Black 52.252+2 51.865 51.623+1 50.869+1 50.980+1 50.147 +0.298
 6 xnc 211 Charles Pompei 2011 Corvette Grey 51.557+3 50.444+2 50.890 51.412 50.953+2 50.890 +0.743
 7 xnc 247 Scott Witte 2025 BMW M2 Blue 51.068 50.939 50.298+1 51.237 51.397 50.939 +0.049
-8 xnc 201 Tony Petrilla 2024 Porsche Cayman S Guards Red 51.259+dnf 49.131+1 49.201+1 48.344+2 49.274+3 51.131 +0.192
+8 xnc 201 Antony Petrilla 2024 Porsche Cayman S Guards Red 51.259+dnf 49.131+1 49.201+1 48.344+2 49.274+3 51.131 +0.192
 9 xnc 258 Corey Brown 2012 Mini Cooper JCW Black 52.606+1 51.764+1 54.666 51.885 51.190 51.190 +0.059
 10 xnc 246 Christopher Moody 1997 BMW M3 Alpine White 51.113+3 51.322 51.322 +0.132
 11 xnc 213 Peter Grasso 2020 BMW M2cs Blue 53.069+1 52.002 53.692 52.002 +0.680
