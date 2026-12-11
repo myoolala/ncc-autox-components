@@ -63,7 +63,7 @@ Total Entries: 17 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
 10 x3 194 Kyle Prudence 2023 Volkswagen Golf R Blue 55.104+1 54.939 55.948 54.960 54.939 +0.103
 11 x3 153 Charles Huffman 2020 Subaru WRX White 64.989 56.650 55.126 55.108 55.108 +0.169
 12 x3 115 Chan Won 2024 Honda Civic Type R Blue 59.541 61.415+dnf 57.570 55.696 55.696 +0.588
-13 x3 150 AJ Aviles 2018 Volkswagen Golf Sportwagen 58.242 57.013 56.322 56.766+1 56.322 +0.626
+13 x3 150 Alejandro Aviles 2018 Volkswagen Golf Sportwagen 58.242 57.013 56.322 56.766+1 56.322 +0.626
 14 x3 183 Aaron Shimanov 2018 Subaru WRX Red 65.692 59.664 59.950 57.918 57.918 +1.596
 Final Results Page 1 of 3
 
@@ -103,11 +103,11 @@ Total Entries: 7 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
 7 t1 134 Brandy Brown 2021 Mini GP3 Racing Grey 72.146 69.589 66.791 64.552+1 66.552 +9.209
 nov - 'Novice'
 Total Entries: 5 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
-1T ns 145 Charles Denton 2025 BMW M2 Red 66.790 63.564+dnf 61.741 58.448 57.560+dnf 58.448 [-]3.470
-2T ns 128 Uzair Ghori 2024 Mazda Miata GREY 85.112+dnf 71.382 66.390 61.918 61.918 +3.470
-3 ns 133 Joseph Ponzetti 2022 BMW M3 Competition Blue 71.937 67.224 65.153 67.137+1 65.153 +3.235
-4 ns 173 Sunny Sun 1994 Toyota MR2 Red 77.618 87.488+dnf 70.099 67.495+dnf 70.099 +4.946
-5 ns 118 Julia Coggins 2011 BMW 328i Blue 88.678 76.592+dnf 71.191 70.734 70.734 +0.635
+1T nov 145 Charles Denton 2025 BMW M2 Red 66.790 63.564+dnf 61.741 58.448 57.560+dnf 58.448 [-]3.470
+2T nov 128 Uzair Ghori 2024 Mazda Miata GREY 85.112+dnf 71.382 66.390 61.918 61.918 +3.470
+3 nov 133 Joseph Ponzetti 2022 BMW M3 Competition Blue 71.937 67.224 65.153 67.137+1 65.153 +3.235
+4 nov 173 Sunny Sun 1994 Toyota MR2 Red 77.618 87.488+dnf 70.099 67.495+dnf 70.099 +4.946
+5 nov 118 Julia Coggins 2011 BMW 328i Blue 88.678 76.592+dnf 71.191 70.734 70.734 +0.635
 xnc - 'Non-Comp'
 Total Entries: 54 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
 1T xnc 251 Matt Huffman 2007 Mazda RX-8 Blue 50.200 49.415 49.365+1 49.415 [-]0.059
