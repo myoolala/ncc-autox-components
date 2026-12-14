@@ -95,14 +95,14 @@ Total Entries: 5 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
 5 s1 135 Dominic Dixon 2013 Mini Cooper S Pepper White 72.672+1 74.490 69.971 68.765+1 69.971 +3.029
 nov - 'Novice'
 Total Entries: 6 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
-1T ns 235 John Maier 2022 BMW M3 Competition Portimao Blue 66.875 65.165 58.349+1 62.773 62.764 62.227 60.349 [-]3.737
-2T nt 195 Jesse Anderson 2024 BMW M2 Black 71.650+dnf 69.559+dnf 65.934 64.086 64.086 +3.737
-3T ns 133 Joseph Ponzetti 2022 BMW M3 Competition Blue 73.050 70.604 69.752 68.277 68.277 +4.191
-4 109 Charles Denton 2025 BMW M2 Red 71.343+dnf 68.830 68.830 +0.553
-5 ns 155 Kieran Hatton 2022 Kia Stinger GT-Line White 76.107 68.925+dnf 69.001 65.234+dnf 69.001 +0.171
-6 ns 139 Meggan Robinson 2024 Subaru WRX blue 79.298+dnf 78.229+dnf 71.806 69.211 69.211 +0.210
+1T nov 235 John Maier 2022 BMW M3 Competition Portimao Blue 66.875 65.165 58.349+1 62.773 62.764 62.227 60.349 [-]3.737
+2T nov 195 Jesse Anderson 2024 BMW M2 Black 71.650+dnf 69.559+dnf 65.934 64.086 64.086 +3.737
+3T nov 133 Joseph Ponzetti 2022 BMW M3 Competition Blue 73.050 70.604 69.752 68.277 68.277 +4.191
+4 nov 109 Charles Denton 2025 BMW M2 Red 71.343+dnf 68.830 68.830 +0.553
+5 nov 155 Kieran Hatton 2022 Kia Stinger GT-Line White 76.107 68.925+dnf 69.001 65.234+dnf 69.001 +0.171
+6 nov 139 Meggan Robinson 2024 Subaru WRX blue 79.298+dnf 78.229+dnf 71.806 69.211 69.211 +0.210
 xnc - 'Non-Comp'
-Total Entries: 41 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
+Total Entries: 40 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
 1T xnc 299 Mark Canekeratne 2004 BMW 330 Ci Hyper Silver 53.791 53.966+2 52.940 54.137+2 53.166 52.940 [-]0.188
 2T xnc 263 Forrest Johnston 2019 Mazda Miata Red 53.792 53.727 53.128 53.594 52.459+dnf 53.128 +0.188
 3T xnc 221 Marc Gange 2018 Audi TT Grey 54.079+3 54.320 54.177 59.761 53.657 53.628 53.628 +0.500
@@ -124,24 +124,23 @@ Total Entries: 41 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
 19 xnc 279 Jared Elosta 2014 Porsche Cayman S Grey 57.333 57.463 67.005 58.653 64.094 57.333 +0.144
 20 xnc 243 John Lattanzio 2001 BMW Z3 Black 60.928 57.883 58.641+1 58.122 57.883 +0.550
 21 xnc 280 Evan Ferber 2020 Ford Mustang GT Dark Blue 58.714 58.364 58.482 55.963+1 57.963 +0.080
-22 xnc 999 Test Driver Test Driver 63.630 58.481 77.468 64.148 90.522 89.243 58.481 +0.518
-23 xnc 208 John French 2017 Subaru BRZ Silver 60.937 60.159 60.474 59.274 62.097 59.274 +0.793
+22 xnc 208 John French 2017 Subaru BRZ Silver 60.937 60.159 60.474 59.274 62.097 59.274 +1.311
 
-24 xnc 223 Troy Self 2023 Toyota Supra Gray 60.361+1 59.353 59.287 59.287 +0.013
-25 xnc 244 Michael Kohut 2015 Subaru BRZ Blue 62.117 61.449 59.812 59.812 +0.525
-26 xnc 227 Travis Ingold 2017 Chevrolet Corvette Grand Sport Red 62.279 59.970+1 60.513 59.816 59.816 +0.004
-27 xnc 203 Craig Baron 2014 Mini JCW Coupe Orange 60.371+1 60.106 59.993 61.195+1 60.269 59.993 +0.177
-28 xnc 295 Jesse Anderson 2024 BMW M2 Black 63.864+1 61.189+1 60.300 61.973 60.354 60.300 +0.307
-29 xnc 212 Bryan Goubeau 1997 BMW 318i Schwarz 59.496+1 58.646+1 58.688+2 60.646 +0.346
-30 xnc 210 Dennis Marmalyukov 2021 Toyota Corolla Hatchback Black 60.946 60.753 61.312 61.768+1 60.892 60.753 +0.107
-31 xnc 200 Paul Brockman 2024 BMW M240Xi Blue 61.267 61.269 61.803 60.970 63.587 60.970 +0.217
-32 xnc 226 David Roberts 2004 Chevrolet Corvette Z06 Blue 60.946+3 92.097 61.274 63.432 60.802+1 61.274 +0.304
-33 xnc 256 David Widdifield 2012 Mini S Red 62.067 61.298 61.480 61.332 61.298 +0.024
-34 xnc 230 Kristen Self 2011 BMW 328i Gray 62.200 60.488+1 62.023 61.528 61.528 +0.230
-35 xnc 232 George Polak 2024 Lexus LC 500 Black 63.950 63.008 62.152 61.981 61.722 61.722 +0.194
-36 xnc 265 Richard MacGregor 2025 BMW M3 Competition AWD Toronto Red 65.372+dnf 62.947 64.681+dnf 62.468 60.929+dnf 62.468 +0.746
-37 xnc 286 William Elliott 2001 BMW 330i Blue 63.525+1 63.499+1 63.490 63.086 63.603 63.086 +0.618
-38 xnc 207 Mimsy Rosenberg 2023 Toyota GR86 White 65.967 63.578 63.578 +0.492
-39 xnc 229 Dan Lange 2008 BMW 328xi Red 68.123 77.230+dnf 64.572 66.386+dnf 65.011 64.530 64.530 +0.952
-40 xnc 228 Bailey Lieberman 2011 BMW 128i Black 67.733 66.323 64.995 64.880+1 67.101 64.995 +0.465
-41 xnc 289 Sage Elliott 2001 BMW 330i Blue 69.139+1 65.633 65.494+1 65.799 68.866 65.633 +0.638
+23 xnc 223 Troy Self 2023 Toyota Supra Gray 60.361+1 59.353 59.287 59.287 +0.013
+24 xnc 244 Michael Kohut 2015 Subaru BRZ Blue 62.117 61.449 59.812 59.812 +0.525
+25 xnc 227 Travis Ingold 2017 Chevrolet Corvette Grand Sport Red 62.279 59.970+1 60.513 59.816 59.816 +0.004
+26 xnc 203 Craig Baron 2014 Mini JCW Coupe Orange 60.371+1 60.106 59.993 61.195+1 60.269 59.993 +0.177
+27 xnc 295 Jesse Anderson 2024 BMW M2 Black 63.864+1 61.189+1 60.300 61.973 60.354 60.300 +0.307
+28 xnc 212 Bryan Goubeau 1997 BMW 318i Schwarz 59.496+1 58.646+1 58.688+2 60.646 +0.346
+29 xnc 210 Dennis Marmalyukov 2021 Toyota Corolla Hatchback Black 60.946 60.753 61.312 61.768+1 60.892 60.753 +0.107
+30 xnc 200 Paul Brockman 2024 BMW M240Xi Blue 61.267 61.269 61.803 60.970 63.587 60.970 +0.217
+31 xnc 226 David Roberts 2004 Chevrolet Corvette Z06 Blue 60.946+3 92.097 61.274 63.432 60.802+1 61.274 +0.304
+32 xnc 256 David Widdifield 2012 Mini S Red 62.067 61.298 61.480 61.332 61.298 +0.024
+33 xnc 230 Kristen Self 2011 BMW 328i Gray 62.200 60.488+1 62.023 61.528 61.528 +0.230
+34 xnc 232 George Polak 2024 Lexus LC 500 Black 63.950 63.008 62.152 61.981 61.722 61.722 +0.194
+35 xnc 265 Richard MacGregor 2025 BMW M3 Competition AWD Toronto Red 65.372+dnf 62.947 64.681+dnf 62.468 60.929+dnf 62.468 +0.746
+36 xnc 286 William Elliott 2001 BMW 330i Blue 63.525+1 63.499+1 63.490 63.086 63.603 63.086 +0.618
+37 xnc 207 Mimsy Rosenberg 2023 Toyota GR86 White 65.967 63.578 63.578 +0.492
+38 xnc 229 Dan Lange 2008 BMW 328xi Red 68.123 77.230+dnf 64.572 66.386+dnf 65.011 64.530 64.530 +0.952
+39 xnc 228 Bailey Lieberman 2011 BMW 128i Black 67.733 66.323 64.995 64.880+1 67.101 64.995 +0.465
+40 xnc 289 Sage Elliott 2001 BMW 330i Blue 69.139+1 65.633 65.494+1 65.799 68.866 65.633 +0.638

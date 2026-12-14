@@ -45,12 +45,12 @@ Total Entries: 5 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
 2 x2 176 Alex Yang 2014 Porsche Cayman S Black 55.032 51.555 51.236 51.041 59.564 50.972 50.972 +3.740
 3 x2 115 Chan Won 2025 Lotus Emira V6 Grey 56.310 53.976+1 52.935 53.161 52.135 51.739 51.739 +0.767
 4 x2 111 Kihun Cha 2020 Toyota Supra White 59.739 54.550 53.043 53.058 54.817 52.367 52.367 +0.628
-5 x2 184 Set Koch Jeep grand cherokee 55.403+dnf 55.848 53.560 53.503 53.490 54.191+1 53.490 +1.123
+5 x2 184 Seth Koch Jeep grand cherokee 55.403+dnf 55.848 53.560 53.503 53.490 54.191+1 53.490 +1.123
 x3 - 'Non-BMW 3'
 Total Entries: 14 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
 1 x3 121 Marc Gange 2018 Audi TT Grey 50.017 48.753 48.058+2 48.135+3 48.092 48.052 48.052 [-]1.133
 2 x3 179 Howard Leikin 2008 Lotus Exige S240 red 51.612 49.493 49.185 49.295 49.553+1 49.002+4 49.185 +1.133
-3 x3 101 Tony Petrilla 2024 Porsche Cayman S Guards Red 55.519 50.705 49.818 49.415 49.286 49.344 49.286 +0.101
+3 x3 101 Antony Petrilla 2024 Porsche Cayman S Guards Red 55.519 50.705 49.818 49.415 49.286 49.344 49.286 +0.101
 4 x3 152 Curtis Huffman 2020 Subaru WRX White 51.459 50.789 50.205+1 49.573 49.547 49.404 49.404 +0.118
 5 x3 178 Ethan Fermanis 2022 Porsche 718 Cayman S Chalk 53.667 52.398 51.056 51.431 48.893+1 49.527 49.527 +0.123
 6 x3 196 John Cho 2002 Porsche 996 C4S Black 51.136 50.206 50.770 50.471 49.224+1 50.437 50.206 +0.679
@@ -89,10 +89,10 @@ Total Entries: 6 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
 6 t1 134 Brandy Brown 2021 Mini GP3 Racing Grey 74.359 70.131 67.692 66.909 62.366 61.434 61.434 +1.060
 nov - 'Novice'
 Total Entries: 4 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
-1 ns 155 Kieran Hatton 2022 Kia Stinger GT-Line White 81.419 72.394 68.913 62.485+dnf 65.070 59.751 59.751 [-]0.301
-2 109 Charles Denton 2025 BMW M2 Red 72.853 69.827 71.151 69.054 64.394 60.052 60.052 +0.301
-3 ns 133 Joseph Ponzetti 2022 BMW M3 Competition Blue 72.722 72.638 69.588 67.464 63.910 61.295 61.295 +1.243
-4 ns 107 Charlie Hollerith 2020 Ford Mustang Bullitt Green 74.214 74.030 69.854 69.258 66.476 61.974 61.974 +0.679
+1 nov 155 Kieran Hatton 2022 Kia Stinger GT-Line White 81.419 72.394 68.913 62.485+dnf 65.070 59.751 59.751 [-]0.301
+2 nov 109 Charles Denton 2025 BMW M2 Red 72.853 69.827 71.151 69.054 64.394 60.052 60.052 +0.301
+3 nov 133 Joseph Ponzetti 2022 BMW M3 Competition Blue 72.722 72.638 69.588 67.464 63.910 61.295 61.295 +1.243
+4 nov 107 Charlie Hollerith 2020 Ford Mustang Bullitt Green 74.214 74.030 69.854 69.258 66.476 61.974 61.974 +0.679
 xnc - 'Non-Comp'
 Total Entries: 39 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
 1 xnc 291 Patrick Gaffney 2022 Porsche GT4 Dirty Martini 47.243 46.769 46.666 46.482 46.367 46.596+1 46.367 [-]0.709
@@ -103,7 +103,7 @@ Total Entries: 39 Car Color Run 1 Run 2 Run 3 Run 4 Run 5 Run 6 Total Diff.
 6 xnc 279 Howard Leikin 2008 Lotus Exige S240 red 80.959+dnf 49.019 48.475+2 48.905 48.976 49.244 48.905 +0.364
 7 xnc 289 Kam Bakhtian 2008 Z4m coupe Black 52.596 53.318 49.942+1 49.340 48.918 49.030 48.918 +0.013
 8 xnc 220 Al Pacheco 2022 Toyota GR86 Track bRed 52.595 50.320 49.939 49.601 49.061 49.770 49.061 +0.143
-9 xnc 201 Tony Petrilla 2024 Porsche Cayman S Guards Red 50.191 49.107+1 49.705 49.350 52.589+3 49.588 49.350 +0.289
+9 xnc 201 Antony Petrilla 2024 Porsche Cayman S Guards Red 50.191 49.107+1 49.705 49.350 52.589+3 49.588 49.350 +0.289
 10 xnc 296 John Cho 2002 Porsche 996 C4S Black 50.440 49.543 50.025 49.412 49.342+1 49.412 +0.062
 11 xnc 225 Samuel Poticha 2004 BMW 330I ZHP Silver 50.351 50.562 49.912 50.356 50.337 49.912 +0.500
 12 xnc 227 Florent Abaziou 2007 Lotus Exige S Grey 53.657 51.150 50.432 52.014 51.628 52.256+1 50.432 +0.520
